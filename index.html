@@ -199,14 +199,14 @@
   </footer>
 
   <script>
-    // Days left until graduation
+    // find days of grad
     var gradDate = new Date("June 25, 2029");
     var today = new Date();
     var diffTime = gradDate - today;
     var diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
     document.getElementById("grad-countdown").innerText = diffDays + " days until Class of 2029 graduation";
 
-    // Switch interest text
+    // intersect text
     function pickInterest(topic, btn) {
       var box = document.getElementById("interest-box");
 
@@ -227,7 +227,6 @@
       btn.classList.add("active");
     }
 
-    // Random facts array - swap these with real ones about you
     var facts = [
       "I made this website using plain HTML, CSS, and JS.",
       "I go to Bronx Science.",
@@ -240,7 +239,7 @@
       document.getElementById("fact-text").innerText = facts[randomIndex];
     }
 
-    // Simple click counter
+    // making simple click counter
     var count = 0;
     function addClick() {
       count = count + 1;
