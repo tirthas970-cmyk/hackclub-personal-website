@@ -2,233 +2,112 @@
 <html>
 <head>
   <title>Tirtha Sha</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background-color: white;
-      color: #222;
-      max-width: 720px;
-      margin: 30px auto;
-      padding: 0 20px;
-      line-height: 1.5;
-    }
-
-    nav {
-      border-bottom: 2px solid #222;
-      padding-bottom: 10px;
-      margin-bottom: 25px;
-    }
-
-    nav a {
-      margin-right: 16px;
-      color: #1b6e2d;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    nav a:hover {
-      text-decoration: underline;
-    }
-
-    h1 {
-      margin-bottom: 5px;
-    }
-
-    h2 {
-      margin-top: 0;
-      font-weight: normal;
-      font-size: 18px;
-      color: #555;
-    }
-
-    h3 {
-      margin-top: 30px;
-      border-bottom: 1px solid #ccc;
-      padding-bottom: 4px;
-    }
-
-    .countdown {
-      font-family: monospace;
-      background-color: #f4f4f4;
-      border: 1px solid #ccc;
-      padding: 8px 12px;
-      display: inline-block;
-      margin-top: 8px;
-      font-size: 14px;
-    }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 12px;
-    }
-
-    td {
-      border: 1px solid #ccc;
-      padding: 8px 10px;
-    }
-
-    td.label {
-      background-color: #f4f4f4;
-      font-weight: bold;
-      width: 35%;
-    }
-
-    button {
-      background-color: #f4f4f4;
-      border: 1px solid #888;
-      padding: 6px 12px;
-      margin-right: 6px;
-      margin-bottom: 6px;
-      cursor: pointer;
-      font-size: 14px;
-    }
-
-    button:hover {
-      background-color: #e4e4e4;
-    }
-
-    button.active {
-      background-color: #1b6e2d;
-      color: white;
-      border-color: #1b6e2d;
-    }
-
-    #interest-box {
-      border: 1px solid #ccc;
-      background-color: #fafafa;
-      padding: 12px;
-      margin-top: 8px;
-    }
-
-    img {
-      max-width: 100%;
-      width: 440px;
-      border: 1px solid #ccc;
-      padding: 4px;
-      display: block;
-      margin: 12px 0;
-    }
-
-    .fun-box {
-      border: 1px solid #ccc;
-      padding: 14px;
-      background-color: #fafafa;
-      margin-top: 10px;
-    }
-
-    footer {
-      margin-top: 40px;
-      padding-top: 12px;
-      border-top: 1px solid #ccc;
-      font-size: 13px;
-      color: #666;
-    }
-  </style>
 </head>
 <body>
 
   <nav>
-    <a href="#about">About</a>
-    <a href="#interests">Interests</a>
-    <a href="#school">School</a>
+    <a href="#about">About</a> |
+    <a href="#interests">Interests</a> |
+    <a href="#school">School</a> |
     <a href="#fun">Extras</a>
   </nav>
+
+  <hr>
 
   <div id="about">
     <h1>Tirtha Sha</h1>
     <h2>Programmer, BXSCI Sophomore, Class of 2029</h2>
     <p>Welcome to my personal page. Here is some basic info about me and the stuff I'm into.</p>
-    <div class="countdown" id="grad-countdown">Loading countdown...</div>
+    <p><strong id="grad-countdown">Loading countdown...</strong></p>
 
-    <table>
+    <table border="1" cellpadding="6">
       <tr>
-        <td class="label">School</td>
+        <th>School</th>
         <td>The Bronx High School of Science</td>
       </tr>
       <tr>
-        <td class="label">Grade</td>
+        <th>Grade</th>
         <td>Sophomore (Class of 2029)</td>
       </tr>
       <tr>
-        <td class="label">Learning</td>
-        <td>HTML, CSS, JavaScript</td>
+        <th>Learning</th>
+        <td>HTML, JavaScript</td>
       </tr>
       <tr>
-        <td class="label">Location</td>
+        <th>Location</th>
         <td>NYC</td>
       </tr>
     </table>
   </div>
 
+  <hr>
+
   <div id="interests">
     <h3>My Interests</h3>
     <p>Click a button to see more:</p>
 
-    <button class="active" onclick="pickInterest('coding', this)">Coding</button>
-    <button onclick="pickInterest('astronomy', this)">Astronomy</button>
-    <button onclick="pickInterest('robotics', this)">Robotics</button>
-    <button onclick="pickInterest('soccer', this)">Soccer</button>
+    <button onclick="pickInterest('coding')">Coding</button>
+    <button onclick="pickInterest('astronomy')">Astronomy</button>
+    <button onclick="pickInterest('robotics')">Robotics</button>
+    <button onclick="pickInterest('soccer')">Soccer</button>
 
-    <div id="interest-box">
-      I like making small web projects and learning how websites and programs work.
-    </div>
+    <p id="interest-box">
+      <strong>Coding:</strong> I like making small web projects and learning how websites and programs work.
+    </p>
   </div>
+
+  <hr>
 
   <div id="school">
     <h3>My School</h3>
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/BronxScience.jpg/330px-BronxScience.jpg" alt="Bronx Science">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/BronxScience.jpg/330px-BronxScience.jpg" alt="Bronx Science" width="440">
+    <br>
     <a href="https://www.bxscience.edu/" target="_blank">Visit BXSCI</a>
   </div>
 
+  <hr>
+
   <div id="fun">
     <h3>Extras</h3>
-    <div class="fun-box">
-      <button onclick="randomFact()">Show Random Fact</button>
-      <p id="fact-text">Click the button for a random fact about me.</p>
-    </div>
+    <button onclick="randomFact()">Show Random Fact</button>
+    <p id="fact-text">Click the button for a random fact about me.</p>
 
-    <div class="fun-box">
-      <button onclick="addClick()">Say Hi</button>
-      <span id="hi-count">0 people said hi (this session)</span>
-    </div>
+    <button onclick="addClick()">Say Hi</button>
+    <span id="hi-count">0 people said hi (this session)</span>
   </div>
 
+  <hr>
+
   <footer>
-    Made by Tirtha Sha
+    <small>Made by Tirtha Sha</small>
   </footer>
 
   <script>
-    // find days of grad
+    // Days left until graduation
     var gradDate = new Date("June 25, 2029");
     var today = new Date();
     var diffTime = gradDate - today;
     var diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
     document.getElementById("grad-countdown").innerText = diffDays + " days until Class of 2029 graduation";
 
-    // intersect text
-    function pickInterest(topic, btn) {
+    // Switch interest text
+    function pickInterest(topic) {
       var box = document.getElementById("interest-box");
 
       if (topic == "coding") {
-        box.innerText = "I like making small web projects and learning how websites and programs work.";
+        box.innerHTML = "<strong>Coding:</strong> I like making small web projects and learning how websites and programs work.";
       } else if (topic == "astronomy") {
-        box.innerText = "I'm into space, planets, and astronomy (even if NYC light pollution makes stargazing hard).";
+        box.innerHTML = "<strong>Astronomy:</strong> I'm into space, planets, and astronomy (even if NYC light pollution makes stargazing hard).";
       } else if (topic == "robotics") {
-        box.innerText = "Building robots and coding them to actually move and do stuff.";
+        box.innerHTML = "<strong>Robotics:</strong> Building robots and coding them to actually move and do stuff.";
       } else if (topic == "soccer") {
-        box.innerText = "Playing soccer and keeping up with matches.";
+        box.innerHTML = "<strong>Soccer:</strong> Playing soccer and keeping up with matches.";
       }
-
-      var buttons = document.querySelectorAll("#interests button");
-      for (var i = 0; i < buttons.length; i++) {
-        buttons[i].classList.remove("active");
-      }
-      btn.classList.add("active");
     }
 
+    // Random facts array
     var facts = [
-      "I made this website using plain HTML, CSS, and JS.",
+      "I made this website using plain HTML and JS.",
       "I go to Bronx Science.",
       "I'm interested in both robotics and astronomy.",
       "I play soccer in my free time."
@@ -239,7 +118,7 @@
       document.getElementById("fact-text").innerText = facts[randomIndex];
     }
 
-    // making simple click counter
+    // Simple click counter
     var count = 0;
     function addClick() {
       count = count + 1;
